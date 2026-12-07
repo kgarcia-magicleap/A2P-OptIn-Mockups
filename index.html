@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magic Leap People – SMS Opt-In Flow Mockups</title>
+<style>
+  :root { --ink:#16181d; --muted:#5b6270; --line:#d9dde4; --bg:#f4f5f8; --card:#ffffff; --accent:#3a2bd6; --warn-bg:#fff4d6; --warn-ink:#6b4a00; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+  .banner { background:var(--warn-bg); color:var(--warn-ink); padding:12px 16px; text-align:center; font-weight:600; font-size:14px; border-bottom:1px solid #ecd9a0; }
+  main { max-width:860px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:26px; margin:16px 0 4px; }
+  h2 { font-size:20px; margin:0 0 4px; }
+  h3 { font-size:15px; margin:20px 0 6px; }
+  p.lead { color:var(--muted); margin:0 0 20px; }
+  nav a { display:inline-block; margin:0 12px 8px 0; color:var(--accent); font-size:14px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:24px; margin:24px 0; }
+  .tag { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:var(--accent); margin-bottom:6px; }
+  .note { color:var(--muted); font-size:14px; margin:4px 0 16px; }
+  .screen { border:1px solid var(--line); border-radius:8px; padding:20px; background:#fbfbfd; }
+  .screen .brand { font-weight:800; letter-spacing:.02em; margin-bottom:2px; }
+  .screen .sub { color:var(--muted); font-size:13px; margin-bottom:16px; }
+  label.f { display:block; font-size:13px; font-weight:600; margin:12px 0 4px; }
+  .input { border:1px solid #b9bfca; border-radius:6px; padding:9px 10px; background:#fff; font-size:14px; color:#333; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .consent { display:flex; gap:10px; align-items:flex-start; margin-top:14px; padding:12px; border:2px solid var(--accent); border-radius:8px; background:#f3f1ff; font-size:13.5px; }
+  .box { flex:0 0 18px; height:18px; border:2px solid #555; border-radius:3px; background:#fff; margin-top:2px; }
+  .btn { display:inline-block; margin-top:16px; background:var(--ink); color:#fff; padding:9px 18px; border-radius:6px; font-size:14px; font-weight:600; }
+  .sms { max-width:420px; background:#e9e9ee; border-radius:14px; padding:10px 14px; font-size:14px; margin:8px 0; }
+  .sms.in { background:#d9e8ff; margin-left:auto; }
+  .script { border-left:4px solid var(--accent); padding:8px 14px; background:#f3f1ff; font-size:14.5px; margin:8px 0; }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  td, th { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#f0f1f5; width:34%; }
+  a { color:var(--accent); }
+  @media (max-width:560px){ .row { grid-template-columns:1fr; } section { padding:16px; } }
+</style>
+</head>
+<body>
+<div class="banner">MOCKUP — planned SMS opt-in flows, not yet live. Prepared for A2P 10DLC campaign review.</div>
+<main>
+  <h1>Magic Leap People — SMS Opt-In Flows</h1>
+  <p class="lead">Brand: Magic Leap, Inc. &nbsp;·&nbsp; Program: Magic Leap People text messaging &nbsp;·&nbsp; Use case: two-way HR and recruiting support (no marketing).</p>
+  <nav>
+    <a href="#candidates">1. Candidates (web form)</a>
+    <a href="#verbal">2. Candidates (verbal)</a>
+    <a href="#employees">3. Employees</a>
+    <a href="#vendors">4. Vendors &amp; former employees</a>
+    <a href="#messages">5. Confirmation, STOP, HELP</a>
+    <a href="#terms">6. SMS terms</a>
+  </nav>
+
+  <section id="candidates">
+    <span class="tag">Flow 1</span>
+    <h2>Candidates — careers application form</h2>
+    <p class="note">Shown on each job application. The checkbox is optional, separate from the phone field, and unchecked by default. Applying does not by itself opt a candidate in.</p>
+    <div class="screen">
+      <div class="brand">MAGIC LEAP · Careers</div>
+      <div class="sub">Apply for this job</div>
+      <div class="row">
+        <div><label class="f">First name *</label><div class="input">Jordan</div></div>
+        <div><label class="f">Last name *</label><div class="input">Rivera</div></div>
+      </div>
+      <label class="f">Email *</label><div class="input">jordan.rivera@example.com</div>
+      <label class="f">Mobile phone (optional)</label><div class="input">(555) 010-0142</div>
+      <div class="consent">
+        <div class="box" aria-label="Unchecked checkbox"></div>
+        <div>I agree to receive text messages from <b>Magic Leap People</b> about my application, including interview scheduling and status updates, at the mobile number provided. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of applying or of employment. See our <a href="https://www.magicleap.com/legal/privacy-policy">Privacy Policy</a> and <a href="#terms">SMS Terms</a>.</div>
+      </div>
+      <div class="btn">Submit application</div>
+    </div>
+  </section>
+
+  <section id="verbal">
+    <span class="tag">Flow 2</span>
+    <h2>Candidates — verbal opt-in on a screening call</h2>
+    <p class="note">Used only when a candidate did not tick the box on the application. The recruiter reads the script at the start of the call.</p>
+    <h3>Script read by the recruiter</h3>
+    <div class="script">"Before we start, may Magic Leap People send text messages to this mobile number about your application, such as interview scheduling and status updates? Message frequency varies, and message and data rates may apply. You can reply STOP at any time to opt out, or HELP for help. Saying no will not affect your application. Do you agree?"</div>
+    <h3>How consent is recorded</h3>
+    <table>
+      <tr><th>If the candidate says yes</th><td>The recruiter records "SMS consent: Yes" on the candidate's record in the applicant tracking system, with the date, time, mobile number, and recruiter name. A confirmation text (see section 5) is sent before any other message.</td></tr>
+      <tr><th>If the candidate says no</th><td>The recruiter records "SMS consent: No". No text messages are sent. Contact continues by email or phone.</td></tr>
+    </table>
+  </section>
+
+  <section id="employees">
+    <span class="tag">Flow 3</span>
+    <h2>Employees — onboarding form in the HR system</h2>
+    <p class="note">Shown during onboarding and available later in the employee profile. Optional and unchecked by default.</p>
+    <div class="screen">
+      <div class="brand">MAGIC LEAP · People Portal</div>
+      <div class="sub">Onboarding · Contact preferences</div>
+      <label class="f">Mobile phone</label><div class="input">(555) 010-0177</div>
+      <div class="consent">
+        <div class="box" aria-label="Unchecked checkbox"></div>
+        <div>I agree to receive text messages from <b>Magic Leap People</b> in response to my HR questions and requests, at the mobile number provided. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is optional and not a condition of employment. See our <a href="https://www.magicleap.com/legal/privacy-policy">Privacy Policy</a> and <a href="#terms">SMS Terms</a>.</div>
+      </div>
+      <div class="btn">Save preferences</div>
+    </div>
+  </section>
+
+  <section id="vendors">
+    <span class="tag">Flow 4</span>
+    <h2>Vendors, benefits providers, and former employees</h2>
+    <p class="note">Magic Leap People does not send the first message to these recipients unless they have opted in by one of the two methods below.</p>
+    <h3>A. The recipient texts first</h3>
+    <p class="note">The Magic Leap People number is listed with this notice wherever it is shared (offboarding materials, People Team email signatures, vendor contact sheets):</p>
+    <div class="script">"Text Magic Leap People at (786) 220-2749 for HR support. By texting this number you agree to receive replies by text message. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Privacy Policy: magicleap.com/legal/privacy-policy"</div>
+    <h3>B. Written consent on a contact form</h3>
+    <div class="screen">
+      <div class="brand">MAGIC LEAP · Vendor / Alumni Contact Form</div>
+      <div class="sub">How should the People Team reach you?</div>
+      <label class="f">Mobile phone (optional)</label><div class="input">(555) 010-0193</div>
+      <div class="consent">
+        <div class="box" aria-label="Unchecked checkbox"></div>
+        <div>I agree to receive text messages from <b>Magic Leap People</b> about my open requests and account or benefits coordination, at the mobile number provided. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is optional. See our <a href="https://www.magicleap.com/legal/privacy-policy">Privacy Policy</a> and <a href="#terms">SMS Terms</a>.</div>
+      </div>
+      <div class="btn">Submit</div>
+    </div>
+  </section>
+
+  <section id="messages">
+    <span class="tag">Messages</span>
+    <h2>Confirmation, STOP, and HELP messages</h2>
+    <h3>Opt-in confirmation (first message after any opt-in)</h3>
+    <div class="sms">Magic Leap People: You are now opted in to text messages about your application or HR request. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.</div>
+    <h3>Opt-out</h3>
+    <div class="sms in">STOP</div>
+    <div class="sms">Magic Leap People: You have been unsubscribed and will receive no further messages. Reply START to resubscribe.</div>
+    <h3>Help</h3>
+    <div class="sms in">HELP</div>
+    <div class="sms">Magic Leap People: For help, email people@magicleap.com. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out.</div>
+  </section>
+
+  <section id="terms">
+    <span class="tag">Terms</span>
+    <h2>Magic Leap People — SMS Terms</h2>
+    <table>
+      <tr><th>Program</th><td>Magic Leap People text messaging, operated by Magic Leap, Inc.</td></tr>
+      <tr><th>What you receive</th><td>Two-way messages about job applications, interview scheduling, HR questions, and benefits or vendor coordination. No marketing or promotional messages.</td></tr>
+      <tr><th>Message frequency</th><td>Varies with your application or request.</td></tr>
+      <tr><th>Cost</th><td>Message and data rates may apply.</td></tr>
+      <tr><th>Opt out</th><td>Reply STOP to any message. You will receive one confirmation and no further messages.</td></tr>
+      <tr><th>Help</th><td>Reply HELP, or email people@magicleap.com.</td></tr>
+      <tr><th>Privacy</th><td>Mobile phone numbers and SMS consent are not sold, and are not shared with third parties or affiliates for marketing or promotional purposes. See the <a href="https://www.magicleap.com/legal/privacy-policy">Privacy Policy</a>.</td></tr>
+      <tr><th>Carriers</th><td>Carriers are not liable for delayed or undelivered messages.</td></tr>
+    </table>
+  </section>
+</main>
+</body>
+</html>
